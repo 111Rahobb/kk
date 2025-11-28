@@ -1,0 +1,254 @@
+
+header nav {
+    flex: 1; 
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 0px;
+   width: 0px;
+ }
+ header nav ul {
+   display: flex; 
+ }
+ header nav ul li a {
+   display: block;
+   color: black;
+   text-decoration: none;
+   font-size: 20px;
+   padding: 25px 25px;
+   font-size: 20px;
+   transition: 1s;
+ }
+ header nav ul a:hover {
+   background-color: #dda87d;
+   border-radius: 90px;
+   padding: 10px;
+ }
+ header .continer{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   position: relative;
+   text-decoration: none;
+   margin-top: 0.01%;
+   padding-top: 0%;
+   padding-bottom: 0%;   
+ }
+ header .logo img {
+   height: 100px;
+   width: 120px;
+   margin-top: 0%;
+   padding-left: 35%;
+ }
+ 
+ .no-bullets {
+   list-style-type: none;
+   margin: 0%;
+ }
+ 
+ body{
+   background-color:bisque  ;
+   margin: 0px;
+ }
+ .img1{
+   
+    position:absolute;
+ left: 90px;
+     padding: auto; 
+    top: 113px;
+  
+
+    }
+.firsttable{
+    border:solid 1px black;
+    background-color:#acd4d8;
+ padding: 10px 20px;
+    border-radius: 13px;
+  cursor:pointer;
+  box-shadow: 0 4px 12px  rgb(133, 133, 106);
+  color:#000000 ;
+} 
+.firsttable:hover{
+    font-size: 14px;
+    background-color: #3cb3ebb7;
+}
+.secondtable{
+    border:solid 1px #000000; 
+    background-color: rgb(255, 235, 168);
+    color: rgb(0, 0, 0);
+ padding: 10px 27px;
+    border-radius: 13px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px  rgb(133, 133, 106);
+  text-align: center;
+ 
+}
+.secondtable:hover{
+    font-size: 14px;
+    background-color: rgb(255, 225, 137);
+}
+.button{
+    padding-top: 5px;
+ padding-inline: 10px;
+} 
+
+.img2{
+        position:absolute;
+left: 410px;
+         padding: auto; 
+        top: 113px;
+        }
+
+
+.img3{
+ position:absolute;
+ left: 730px;
+  padding: auto; 
+ top: 113px;
+ }
+
+
+ .img4{
+  
+    position:absolute;
+    left: 1040px;
+     padding: auto; 
+    top: 113px;
+    }
+ 
+ .Table{
+    border:solid 1px black;
+    background-color:#91b6b9;
+ padding: 10px 30px;
+    border-radius: 13px;
+  cursor:pointer;
+  box-shadow: 0 4px 12px  rgb(133, 133, 106);
+  color:#000000 ;
+margin-top: 20px;
+margin-left: 15px;
+ }
+ .Table:hover{
+
+font-size: 14px;
+    background-color: #3cb3ebb7;
+ }
+
+
+
+ .footer {
+    position:absolute;
+    right: 0px;
+    left: 0px;
+    bottom: 0px;
+    margin: 0%;
+    background-color: #432212;
+    color: #ebe2d9;
+    text-align: center;
+    margin-top: 0%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 130px;
+    padding: 15px 40px;
+    padding-top: 0%;
+ }
+ .continer {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+ }
+ .image {
+    width: 150px;
+    height: 150px;
+    margin-top: 1%;
+    margin-bottom: 5%;
+    padding-right: 10%;
+ }
+ .ps {
+    padding-right: 30%;
+    font-size: 19px;
+ } 
+ .item{
+    border:solid 1px black;
+    background-color:#acd4d8;
+ padding: 10px 20px;
+    border-radius: 13px;
+  cursor:pointer;
+  box-shadow: 0 4px 12px  rgb(133, 133, 106);
+  color:#000000 ;
+} 
+ 
+
+ .wc1{
+    position: relative;
+    top: 270px;
+    left: 126px;
+ }
+ .correct{
+    margin-left: 39px;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 20px;
+    background-color:#acd4d8;
+    border-color: white;
+    
+ }
+ .wrong{
+    font-size: 20px;
+    border-radius: 15px;
+    color: #ffffff;
+    background-color:#acd4d8;
+    border-color: white;
+    
+
+
+ }
+ .wc2{
+    position:absolute;
+    left: 442px;
+    top: 387px;
+    justify-content: center;
+
+ }
+ .wc3{
+     position:absolute;
+ left: 769px;
+  padding: auto; 
+ top: 387px; 
+
+
+ }
+ .wc4{
+    position:absolute;
+    left: 1079px;
+     padding: auto; 
+    top: 387px;
+ }
+ .make{
+    position: relative;
+    /* /* left: 1208px;
+    top: 279px; */
+        left: 1194px;
+    top: 295px;
+    margin-top:  -15px; 
+
+ }
+ .Tabl{
+    background-color:#ffb908 ;
+    color: rgb(255, 255, 255);
+    padding: 12px 25px;
+    border-radius: 15px;
+    cursor: pointer;
+    transform: scale(1);
+    border: none;
+    box-shadow: 0 4px 12px  rgb(133, 133, 106);
+ }
+ .make:hover{
+font-size: 20px;
+ }
+
+   
+      
+
+ 
+
